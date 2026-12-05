@@ -1,0 +1,729 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habitación Detalle — Junior Suite King | Hotel Royal Pedregal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'travertine-limestone': '#F6F3EC',
+        'warm-sand': '#EDE8DD',
+        'volcanic-basalt': '#161615',
+        'basalt-surface': '#1E1D1B',
+        'basalt-border': '#2E2D2A',
+        'primary-ink': '#181715',
+        'secondary-ink': '#57534A',
+        'pedregal-terracotta': '#B55434',
+        'pedregal-terracotta-hover': '#9D4224',
+        'on-terracotta': '#FFFFFF',
+        'botanical-moss': '#24382E',
+        'on-moss': '#F6F3EC',
+        'hairline': '#DCD6C8',
+        'dark-muted': '#B8B2A6',
+        'surface-white': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '2px',
+        'sm': '2px',
+        'md': '2px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['60px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '300' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '300' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.96px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.76px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.88px', fontWeight: '500' }],
+        'mono-xs': ['10px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-travertine-limestone text-primary-ink font-body antialiased selection:bg-pedregal-terracotta selection:text-on-terracotta">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. SOLID LUXURY HEADER (Shell Parity) -->
+    <header id="site-header" class="sticky top-0 inset-x-0 z-50 border-b border-hairline bg-travertine-limestone text-primary-ink">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Left: Minimalist serif monogram & wordmark -->
+        <a href="../royal-pedregal-home/HotelRoyalPedregal.html" class="flex items-center gap-gutter-md group shrink-0">
+          <div class="w-9 h-9 border border-primary-ink flex items-center justify-center rounded-sm shrink-0">
+            <span class="font-display text-title-lg leading-none">RP</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wide leading-none whitespace-nowrap">ROYAL PEDREGAL</span>
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink mt-1 whitespace-nowrap">CIUDAD DE MÉXICO · SUR</span>
+          </div>
+        </a>
+
+        <!-- Center: Clean navigation links -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl">
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#habitaciones" data-design-text-token="label-md" class="font-label text-label-md border-b border-primary-ink pb-0.5 whitespace-nowrap">Habitaciones</a>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Gastronomía</a>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Congresos y Bodas</a>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#complejo-cultural" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Complejo Cultural</a>
+          <a href="../ubicacion-complejo/UbicacionComplejo.html" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Ubicación</a>
+        </nav>
+
+        <!-- Right: Language switch & Terracotta CTA -->
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <button type="button" class="font-mono text-mono-xs uppercase text-secondary-ink hover:text-primary-ink transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="mono-xs">ES / EN</span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <a href="#panel-reserva" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pedregal-terracotta hover:bg-pedregal-terracotta-hover text-on-terracotta font-label text-label-md px-gutter-lg py-gutter-md rounded-sm transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-md">Reservar Ahora</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. ARCHITECTURAL BREADCRUMB & SUITE SWITCHER -->
+      <div class="bg-warm-sand border-b border-hairline">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <a href="../royal-pedregal-home/HotelRoyalPedregal.html#habitaciones" data-design-text-token="label-md" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary-ink hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+              <span>Volver a Habitaciones</span>
+            </a>
+            <span class="text-hairline">|</span>
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">
+              INICIO / HABITACIONES / <span id="breadcrumb-suite-name">JUNIOR SUITE KING</span>
+            </span>
+          </div>
+
+          <div role="tablist" aria-label="Cambiar categoría de habitación" class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-suite="estandar" class="suite-tab px-gutter-md py-gutter-xs border border-hairline bg-travertine-limestone text-primary-ink hover:border-primary-ink font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+              ESTÁNDAR KING · 38 M²
+            </button>
+            <button type="button" data-suite="junior" class="suite-tab px-gutter-md py-gutter-xs border border-primary-ink bg-primary-ink text-travertine-limestone font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+              JUNIOR SUITE KING · 80 M²
+            </button>
+            <button type="button" data-suite="master" class="suite-tab px-gutter-md py-gutter-xs border border-hairline bg-travertine-limestone text-primary-ink hover:border-primary-ink font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+              MASTER SUITE · 110 M²
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. ASYMMETRIC ARCHITECTURAL PHOTO GALLERY -->
+      <section class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin pt-gutter-xl pb-section-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md">
+          <!-- Main Feature Image (8 cols) -->
+          <div class="lg:col-span-8 relative aspect-[16/10] bg-warm-sand border border-hairline rounded-sm overflow-hidden">
+            <img id="gallery-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDis1O4gqUP9d7MveErcZH13x0FTgVMAadDV7UA2AdGH7sZyYtjfFOgLJ5r41mBnU_jBtdZqY5HC8pFn_48Ov-VlItYPxXYQdSb1OEJATGeP0kmOfAcJ5vSSpqcoM9ajilboEsrlCjRo39cSvNw6MziRm-2GURPJwEzyfdqqHfGCyCpfQd8BDzb6WtsUrB9JE3QtySPGnV4mLRdoo76_O8IqHmz362Pp5Bp2Rp7xSzdbPDjqqPwSCMXp4Ie" alt="Junior Suite King con sala de estar independiente y jacuzzi privado en piedra travertino" class="w-full h-full object-cover">
+            <span id="suite-badge" data-design-text-token="mono-xs" class="absolute top-gutter-md left-gutter-md bg-botanical-moss text-on-moss font-mono text-mono-xs uppercase px-gutter-sm py-gutter-xs rounded-sm">
+              MÁS SOLICITADA
+            </span>
+            <div class="absolute bottom-gutter-md left-gutter-md bg-volcanic-basalt/85 text-travertine-limestone px-gutter-md py-gutter-xs rounded-sm">
+              <span id="gallery-caption" data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">
+                VISTA PRINCIPAL · SALA DE ESTAR Y RECÁMARA KING
+              </span>
+            </div>
+          </div>
+
+          <!-- Secondary Detail Stack (4 cols) -->
+          <div class="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-gutter-md">
+            <button type="button" data-img="../../images/room_junior_jacuzzi_detail.jpg" data-caption="BAÑO EN TRAVERTINO · JACUZZI PRIVADO" class="gallery-thumb group relative aspect-[4/3] lg:aspect-[16/10] bg-warm-sand border border-hairline hover:border-primary-ink rounded-sm overflow-hidden text-left transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3XXIReBhEVn1lewTM9YN5NLmKmK5GFB6lm2whMfkTsP4WQ6OEzx4HfyiZ_BvPzQC7a85YzSsuxfWCzhu41UNb5wGNlNrq7_fjVHYb5aj8Pt7OstpJAQmULsMcLsykk6RvG_ihTGvJsofzHrM2gQkkLMJvHy4YZFrywRWbLCIMOJpw8jfqNr7F1ScApplfYmX5AHOCFRPT3d_GcKBfe-tHqwDBQb3Y1G9AEbv-FXm6L_aGOf6NSgJMaPqgpuzNfdZRKNo" alt="Detalle de tina de hidromasaje en piedra travertino y basalto volcánico" class="w-full h-full object-cover">
+              <span data-design-text-token="mono-xs" class="absolute bottom-gutter-sm left-gutter-sm bg-volcanic-basalt/85 text-travertine-limestone font-mono text-mono-xs uppercase px-gutter-sm py-gutter-xs rounded-sm">
+                JACUZZI PRIVADO
+              </span>
+            </button>
+
+            <button type="button" data-img="../../images/room_junior_lounge_detail.jpg" data-caption="ESTANCIA PRIVADA · VISTAS AL PEDREGAL" class="gallery-thumb group relative aspect-[4/3] lg:aspect-[16/10] bg-warm-sand border border-hairline hover:border-primary-ink rounded-sm overflow-hidden text-left transition-colors duration-state-change">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBX48iSee4cMk_hFs6X9RVde23q8FCFhOtG5tC2u04p3XrFS8Fxgw5-r0Ym06vYj7Idrm8UUV31vumGc-N4qsJ_5UbaV_ApcY1r7XVRPSOVk54ew7HaU1oa2MhDfypHAzBI2a7uYdFCrXub6yEsC9uNUkmGuFzPMd4jxo4T75uumpT1p4TUNAtl-P0XhNQDejLrk9i7cqtv1OHHh0A7ZOHUcYQ3FI7EUiwswttJvL8nqdQRgWixmP6ia1orXmCT1xifAQ" alt="Área de descanso con ventanales hacia los jardines del sur de la ciudad" class="w-full h-full object-cover">
+              <span data-design-text-token="mono-xs" class="absolute bottom-gutter-sm left-gutter-sm bg-volcanic-basalt/85 text-travertine-limestone font-mono text-mono-xs uppercase px-gutter-sm py-gutter-xs rounded-sm">
+                ESTANCIA &amp; VISTAS
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TWO-COLUMN SUITE SPECIFICATION & INTERACTIVE BOOKING ENGINE -->
+      <section class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin pb-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- LEFT COLUMN (7 cols): Editorial Overview, Architectural Specs & Amenities -->
+          <div class="lg:col-span-7 flex flex-col gap-section-sm">
+
+            <!-- Title & Narrative -->
+            <div class="flex flex-col gap-gutter-md border-b border-hairline pb-gutter-xl">
+              <span id="suite-eyebrow" data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-secondary-ink">
+                80 M² · PISO ALTO · JACUZZI PRIVADO · MÁX. 3 ADULTOS
+              </span>
+              <h1 id="suite-title" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary-ink text-balance">
+                Junior Suite King
+              </h1>
+              <p id="suite-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-secondary-ink text-pretty max-w-prose">
+                Diseñada con la amplitud de una residencia en el Pedregal: sala de estar independiente con ventanales de piso a techo hacia los jardines del sur, recámara King con aislamiento acústico y tina de hidromasaje en piedra travertino.
+              </p>
+            </div>
+
+            <!-- 4-Cell Architectural Specifications Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 border border-hairline divide-y sm:divide-y-0 sm:divide-x divide-hairline bg-warm-sand rounded-sm">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">SUPERFICIE</span>
+                <span id="spec-size" data-design-text-token="body-lg" class="font-display text-body-lg text-primary-ink tabular-nums">80 m²</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">CAMA</span>
+                <span id="spec-bed" data-design-text-token="body-lg" class="font-display text-body-lg text-primary-ink">1 King Size</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">OCUPACIÓN</span>
+                <span id="spec-occ" data-design-text-token="body-lg" class="font-display text-body-lg text-primary-ink">3 Adultos</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">HIDROMASAJE</span>
+                <span id="spec-bath" data-design-text-token="body-lg" class="font-display text-body-lg text-primary-ink">Jacuzzi Privado</span>
+              </div>
+            </div>
+
+            <!-- Room Amenities (Categorized Architectural Grid) -->
+            <div class="flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">EQUIPAMIENTO &amp; SERVICIOS</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-ink">
+                  Amenidades de la habitación
+                </h2>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl border-t border-b border-hairline py-gutter-xl">
+                <!-- Group 1: Arquitectura y Descanso -->
+                <div class="flex flex-col gap-gutter-md">
+                  <h3 data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink pb-gutter-xs border-b border-hairline">
+                    ARQUITECTURA Y DESCANSO
+                  </h3>
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">hot_tub</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Tina de hidromasaje en piedra travertino</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">weekend</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Sala de estar independiente con sofá</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">volume_off</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Aislamiento acústico de doble cristal</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">bed</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Ropa de cama de algodón egipcio 400 hilos</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">ac_unit</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Climatización digital independiente</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Group 2: Conectividad y Beneficios -->
+                <div class="flex flex-col gap-gutter-md">
+                  <h3 data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink pb-gutter-xs border-b border-hairline">
+                    CONECTIVIDAD Y BENEFICIOS
+                  </h3>
+                  <ul class="flex flex-col gap-gutter-sm">
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">wifi</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Wi-Fi simétrico de alta velocidad sin costo</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">coffee_maker</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Cafetera de cápsulas y minibar selecto</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">pool</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Acceso a alberca exterior e interior climatizada</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">local_parking</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Estacionamiento techado y valet incluido</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">desk</span>
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Escritorio ejecutivo con puertos USB-C</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stay Policies -->
+            <div class="flex flex-col gap-gutter-md">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-ink">
+                Políticas de estancia directa
+              </h2>
+              <div class="divide-y divide-hairline border-t border-b border-hairline">
+                <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Registro de entrada (Check-in)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink tabular-nums">15:00 HRS</span>
+                </div>
+                <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Salida (Check-out)</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink tabular-nums">13:00 HRS</span>
+                </div>
+                <div class="py-gutter-md flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Política de cancelación</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-botanical-moss">FLEXIBLE HASTA 24 HRS ANTES</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN (5 cols): Sticky Interactive Booking Card with Date Picker -->
+          <aside id="panel-reserva" class="lg:col-span-5 lg:sticky lg:top-28 bg-travertine-limestone border border-hairline rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+            <!-- Price Header -->
+            <div class="flex items-start justify-between gap-gutter-md border-b border-hairline pb-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">TARIFA WEB DIRECTA</span>
+                <div class="flex items-center gap-gutter-xs">
+                  <span id="price-per-night" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary-ink tabular-nums">$2,890</span>
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">MXN / NOCHE</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-xs" class="bg-botanical-moss text-on-moss font-mono text-mono-xs uppercase px-gutter-sm py-gutter-xs rounded-sm whitespace-nowrap">
+                AHORRO 32%
+              </span>
+            </div>
+
+            <!-- Selected Dates Summary -->
+            <div class="grid grid-cols-2 border border-hairline divide-x divide-hairline rounded-sm bg-warm-sand">
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">LLEGADA</span>
+                <span id="display-checkin" data-design-text-token="label-md" class="font-label text-label-md text-primary-ink tabular-nums">12 Dic 2026</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">SALIDA</span>
+                <span id="display-checkout" data-design-text-token="label-md" class="font-label text-label-md text-primary-ink tabular-nums">15 Dic 2026</span>
+              </div>
+            </div>
+
+            <!-- Interactive Architectural Date Picker (Diciembre 2026) -->
+            <div class="border border-hairline rounded-sm p-gutter-md bg-surface-white flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink">DICIEMBRE 2026</span>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">SELECCIONE FECHAS</span>
+              </div>
+
+              <div class="grid grid-cols-7 text-center gap-y-1">
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">LU</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">MA</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">MI</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">JU</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">VI</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">SÁ</span>
+                <span class="font-mono text-mono-xs text-secondary-ink py-1">DO</span>
+
+                <!-- Dec 1 2026 is Tuesday, so 1 empty slot -->
+                <span></span>
+                <button type="button" data-day="1" class="cal-day py-1.5 font-body text-body-sm text-secondary-ink line-through cursor-not-allowed" disabled>1</button>
+                <button type="button" data-day="2" class="cal-day py-1.5 font-body text-body-sm text-secondary-ink line-through cursor-not-allowed" disabled>2</button>
+                <button type="button" data-day="3" class="cal-day py-1.5 font-body text-body-sm text-secondary-ink line-through cursor-not-allowed" disabled>3</button>
+                <button type="button" data-day="4" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">4</button>
+                <button type="button" data-day="5" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">5</button>
+                <button type="button" data-day="6" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">6</button>
+
+                <button type="button" data-day="7" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">7</button>
+                <button type="button" data-day="8" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">8</button>
+                <button type="button" data-day="9" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">9</button>
+                <button type="button" data-day="10" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">10</button>
+                <button type="button" data-day="11" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">11</button>
+                <button type="button" data-day="12" class="cal-day py-1.5 font-body text-body-sm bg-pedregal-terracotta text-on-terracotta rounded-sm tabular-nums">12</button>
+                <button type="button" data-day="13" class="cal-day py-1.5 font-body text-body-sm bg-warm-sand text-primary-ink tabular-nums">13</button>
+
+                <button type="button" data-day="14" class="cal-day py-1.5 font-body text-body-sm bg-warm-sand text-primary-ink tabular-nums">14</button>
+                <button type="button" data-day="15" class="cal-day py-1.5 font-body text-body-sm bg-pedregal-terracotta text-on-terracotta rounded-sm tabular-nums">15</button>
+                <button type="button" data-day="16" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">16</button>
+                <button type="button" data-day="17" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">17</button>
+                <button type="button" data-day="18" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">18</button>
+                <button type="button" data-day="19" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">19</button>
+                <button type="button" data-day="20" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">20</button>
+
+                <button type="button" data-day="21" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">21</button>
+                <button type="button" data-day="22" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">22</button>
+                <button type="button" data-day="23" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">23</button>
+                <button type="button" data-day="24" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">24</button>
+                <button type="button" data-day="25" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">25</button>
+                <button type="button" data-day="26" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">26</button>
+                <button type="button" data-day="27" class="cal-day py-1.5 font-body text-body-sm text-primary-ink hover:bg-warm-sand rounded-sm tabular-nums">27</button>
+              </div>
+            </div>
+
+            <!-- Guests & Rate Plan -->
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="detail-guests" data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">HUÉSPEDES</label>
+                <select id="detail-guests" class="w-full bg-surface-white border border-hairline focus:border-primary-ink focus:ring-0 rounded-sm px-gutter-md py-gutter-sm font-body text-body-sm text-primary-ink">
+                  <option value="2">2 Adultos, 1 Habitación</option>
+                  <option value="1">1 Adulto, 1 Habitación</option>
+                  <option value="3">3 Adultos, 1 Habitación</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">PLAN DE TARIFA</span>
+                <div class="grid grid-cols-1 gap-gutter-xs">
+                  <label class="flex items-center justify-between border border-primary-ink bg-warm-sand px-gutter-md py-gutter-sm rounded-sm cursor-pointer">
+                    <span class="flex items-center gap-gutter-sm">
+                      <input type="radio" name="rate-plan" value="0" checked class="text-pedregal-terracotta focus:ring-0">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Solo Habitación</span>
+                    </span>
+                    <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink">BASE</span>
+                  </label>
+                  <label class="flex items-center justify-between border border-hairline bg-surface-white px-gutter-md py-gutter-sm rounded-sm cursor-pointer">
+                    <span class="flex items-center gap-gutter-sm">
+                      <input type="radio" name="rate-plan" value="500" class="text-pedregal-terracotta focus:ring-0">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">Desayuno Primavera Incluido</span>
+                    </span>
+                    <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink tabular-nums">+$500 / NOCHE</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Price Breakdown -->
+            <div class="border-t border-b border-hairline py-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span id="calc-nights-label" data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink tabular-nums">$2,890 MXN × 3 noches</span>
+                <span id="calc-subtotal" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink tabular-nums">$8,670 MXN</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Impuestos (IVA 16% + ISH 3%)</span>
+                <span id="calc-taxes" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink tabular-nums">$1,647 MXN</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Valet parking y Wi-Fi</span>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-botanical-moss">INCLUIDO</span>
+              </div>
+              <div class="border-t border-hairline pt-gutter-sm flex items-baseline justify-between">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">Total estimado</span>
+                <span id="calc-total" data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink tabular-nums">$10,317 MXN</span>
+              </div>
+            </div>
+
+            <!-- Primary Confirm CTA -->
+            <!-- COMPONENT: button-primary -->
+            <button id="confirm-booking-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center bg-pedregal-terracotta hover:bg-pedregal-terracotta-hover text-on-terracotta font-label text-label-md px-gutter-lg py-gutter-md rounded-sm transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-md">Confirmar Reservación Directa →</span>
+            </button>
+
+            <div id="booking-confirmation" class="hidden border border-botanical-moss bg-warm-sand p-gutter-md rounded-sm flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-botanical-moss">PRE-RESERVACIÓN REGISTRADA · FOLIO RP-2026-8492</span>
+              <p id="confirmation-summary" data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink"></p>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- 5. DARK EDITORIAL CROSS-SELL STRIP -->
+      <section class="bg-volcanic-basalt text-travertine-limestone border-t border-basalt-border py-section-sm">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">COMPLEMENTE SU ESTANCIA</span>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-travertine-limestone">
+              Reserve mesa en Restaurante Tezka, disfrute el Brunch Dominical Primavera o asista al Teatro Royal Pedregal.
+            </p>
+          </div>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="label-md" class="font-label text-label-md text-travertine-limestone border-b border-travertine-limestone/50 hover:border-travertine-limestone pb-1 transition-colors duration-state-change whitespace-nowrap self-start lg:self-center">
+            Explorar Gastronomía y Cultura →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. MINIMALIST ARCHITECTURAL FOOTER (Shell Parity) -->
+    <footer class="bg-volcanic-basalt text-travertine-limestone pt-section-md pb-gutter-xl border-t border-basalt-border">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-basalt-border">
+          <!-- Col 1: Brand & Address -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="body-lg" class="font-display text-body-lg tracking-wide text-travertine-limestone whitespace-nowrap">
+              HOTEL ROYAL PEDREGAL
+            </span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+              Anillo Periférico Sur 4363, Jardines en la Montaña, Tlalpan, 14210 Ciudad de México, CDMX
+            </p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-limestone tabular-nums">
+              Tel. 55 5449 4000
+            </p>
+          </div>
+
+          <!-- Col 2: Estancia -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Estancia</span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#habitaciones" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Habitaciones</a></li>
+              <li><a href="#panel-reserva" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Ofertas Directas</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#ubicacion" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Spa &amp; Albercas</a></li>
+              <li><a href="#panel-reserva" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Facturación</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Experiencias -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Experiencias</span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Restaurante Tezka</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Brunch Primavera</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#complejo-cultural" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Teatro Royal</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Bodas</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Newsletter Exclusivo -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Newsletter Exclusivo</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+              Reciba tarifas preferenciales directas y temporadas gastronómicas de Tezka.
+            </p>
+            <form id="newsletter-form" class="flex border border-basalt-border rounded-sm overflow-hidden">
+              <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+              <input id="newsletter-email" type="email" required placeholder="correo@dominio.com" class="flex-1 min-w-0 bg-basalt-surface border-0 px-gutter-md py-gutter-sm font-body text-body-sm text-travertine-limestone placeholder:text-dark-muted focus:ring-0">
+              <button type="submit" class="bg-pedregal-terracotta hover:bg-pedregal-terracotta-hover text-on-terracotta font-label text-label-md px-gutter-md py-gutter-sm transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Suscribirse</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">
+            © 2026 HOTEL ROYAL PEDREGAL · CIUDAD DE MÉXICO
+          </span>
+          <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">
+            AVISO DE PRIVACIDAD · TÉRMINOS DE RESERVACIÓN DIRECTA
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="02f57906bd42f5f0===../../images/room_estandar_king.jpg|||678c0aa01ac606f0===../../images/room_junior_suite.jpg|||b68c73d62cd785be===../../images/room_master_suite.jpg">
+    (function () {
+      const suites = {
+        estandar: {
+          name: 'Habitación Estándar King',
+          breadcrumb: 'HABITACIÓN ESTÁNDAR KING',
+          eyebrow: '38 M² · AISLAMIENTO ACÚSTICO · MÁX. 2 ADULTOS',
+          desc: 'Amplitud superior al sur de la ciudad con escritorio ejecutivo, ventanales con doble acristalamiento y acabados en madera de nogal y piedra travertino.',
+          size: '38 m²',
+          bed: '1 King Size',
+          occ: '2 Adultos',
+          bath: 'Ducha Lluvia',
+          badge: 'TARIFA EJECUTIVA',
+          price: 1650,
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDZ1TFDIvd-aoFRDRZdH4JU87vZouIH7Jb9omyKZX2ZKd03fSC0OPibHTJ54mHtFnGHvkfYGhXKFyHkDa_Se1BmMDUtYZ8UT-xqyu0CI_u0fLwMRhEtb-Z3pr9E7JF8o8wTl4n53iDO2Kvi0pFhx-5q4eDBlrpKj47Sur2EZyjGkyETS5ZX6ykAuMdr5-Fz2zEAGTTSHkXiJnN2qiIPcvDLVqwjW93CaeKTJZNAxul3x8q_aL-qpnUys76UWg',
+          caption: 'VISTA PRINCIPAL · HABITACIÓN ESTÁNDAR KING'
+        },
+        junior: {
+          name: 'Junior Suite King',
+          breadcrumb: 'JUNIOR SUITE KING',
+          eyebrow: '80 M² · PISO ALTO · JACUZZI PRIVADO · MÁX. 3 ADULTOS',
+          desc: 'Diseñada con la amplitud de una residencia en el Pedregal: sala de estar independiente con ventanales de piso a techo hacia los jardines del sur, recámara King con aislamiento acústico y tina de hidromasaje en piedra travertino.',
+          size: '80 m²',
+          bed: '1 King Size',
+          occ: '3 Adultos',
+          bath: 'Jacuzzi Privado',
+          badge: 'MÁS SOLICITADA',
+          price: 2890,
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDis1O4gqUP9d7MveErcZH13x0FTgVMAadDV7UA2AdGH7sZyYtjfFOgLJ5r41mBnU_jBtdZqY5HC8pFn_48Ov-VlItYPxXYQdSb1OEJATGeP0kmOfAcJ5vSSpqcoM9ajilboEsrlCjRo39cSvNw6MziRm-2GURPJwEzyfdqqHfGCyCpfQd8BDzb6WtsUrB9JE3QtySPGnV4mLRdoo76_O8IqHmz362Pp5Bp2Rp7xSzdbPDjqqPwSCMXp4Ie',
+          caption: 'VISTA PRINCIPAL · SALA DE ESTAR Y RECÁMARA KING'
+        },
+        master: {
+          name: 'Master Suite Pedregal',
+          breadcrumb: 'MASTER SUITE PEDREGAL',
+          eyebrow: '110 M² · PISO EJECUTIVO · COMEDOR PRIVADO · MÁX. 4 ADULTOS',
+          desc: 'Residencia ejecutiva de 110 m² con estancia privada, comedor para 6 comensales, amenidades de autor y vistas panorámicas hacia el Ajusco y los jardines del Pedregal.',
+          size: '110 m²',
+          bed: '1 King + Sofá',
+          occ: '4 Adultos',
+          bath: 'Jacuzzi & Vestidor',
+          badge: 'PISO EJECUTIVO',
+          price: 4200,
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAQ-vnJaj71uPR8EkDcC-19tSauWKx2PGVgq0USQfzGwj-jouJ3tAHPuW2mYaqMDIxb-Htvqm7yP3ssi9kKI6moR6r30sEojzb8nbjFOhOMsZ1IkUp-UsiEF_39nkSgxSm2H1WKwhHBru4DBiF9j0_HkIDg-m3WTxi-EAGl_aGlMY4nGHbS9LfADlkwPZpEPXMyXery__ZE6S-vJrJAsq80cNwf75BDRZmrGt7K6ECxetRoKCu88juJfWFF',
+          caption: 'VISTA PRINCIPAL · ESTANCIA Y COMEDOR EJECUTIVO'
+        }
+      };
+
+      let currentSuite = 'junior';
+      let checkInDay = 12;
+      let checkOutDay = 15;
+      let selectingCheckOut = false;
+
+      function formatMXN(num) {
+        return '$' + num.toLocaleString('es-MX');
+      }
+
+      function updateCalculations() {
+        const nights = Math.max(1, checkOutDay - checkInDay);
+        const planExtra = Number(document.querySelector('input[name="rate-plan"]:checked')?.value || 0);
+        const nightly = suites[currentSuite].price + planExtra;
+        const subtotal = nightly * nights;
+        const taxes = Math.round(subtotal * 0.19);
+        const total = subtotal + taxes;
+
+        document.getElementById('price-per-night').textContent = formatMXN(nightly);
+        document.getElementById('display-checkin').textContent = checkInDay + ' Dic 2026';
+        document.getElementById('display-checkout').textContent = checkOutDay + ' Dic 2026';
+        document.getElementById('calc-nights-label').textContent = formatMXN(nightly) + ' MXN × ' + nights + (nights === 1 ? ' noche' : ' noches');
+        document.getElementById('calc-subtotal').textContent = formatMXN(subtotal) + ' MXN';
+        document.getElementById('calc-taxes').textContent = formatMXN(taxes) + ' MXN';
+        document.getElementById('calc-total').textContent = formatMXN(total) + ' MXN';
+      }
+
+      function renderCalendar() {
+        document.querySelectorAll('.cal-day:not([disabled])').forEach((btn) => {
+          const day = Number(btn.getAttribute('data-day'));
+          btn.classList.remove('bg-pedregal-terracotta', 'text-on-terracotta', 'bg-warm-sand', 'text-primary-ink');
+          if (day === checkInDay || day === checkOutDay) {
+            btn.classList.add('bg-pedregal-terracotta', 'text-on-terracotta');
+          } else if (day > checkInDay && day < checkOutDay) {
+            btn.classList.add('bg-warm-sand', 'text-primary-ink');
+          } else {
+            btn.classList.add('text-primary-ink');
+          }
+        });
+      }
+
+      document.querySelectorAll('.cal-day:not([disabled])').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const day = Number(btn.getAttribute('data-day'));
+          if (!selectingCheckOut || day <= checkInDay) {
+            checkInDay = day;
+            checkOutDay = Math.min(27, day + 1);
+            selectingCheckOut = true;
+          } else {
+            checkOutDay = day;
+            selectingCheckOut = false;
+          }
+          renderCalendar();
+          updateCalculations();
+        });
+      });
+
+      document.querySelectorAll('input[name="rate-plan"]').forEach((radio) => {
+        radio.addEventListener('change', updateCalculations);
+      });
+
+      // Suite switcher
+      document.querySelectorAll('.suite-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-suite');
+          if (!suites[key]) return;
+          currentSuite = key;
+          const s = suites[key];
+
+          document.querySelectorAll('.suite-tab').forEach((t) => {
+            t.classList.remove('bg-primary-ink', 'text-travertine-limestone', 'border-primary-ink');
+            t.classList.add('bg-travertine-limestone', 'text-primary-ink', 'border-hairline');
+          });
+          tab.classList.add('bg-primary-ink', 'text-travertine-limestone', 'border-primary-ink');
+          tab.classList.remove('bg-travertine-limestone', 'border-hairline');
+
+          document.getElementById('breadcrumb-suite-name').textContent = s.breadcrumb;
+          document.getElementById('suite-eyebrow').textContent = s.eyebrow;
+          document.getElementById('suite-title').textContent = s.name;
+          document.getElementById('suite-desc').textContent = s.desc;
+          document.getElementById('spec-size').textContent = s.size;
+          document.getElementById('spec-bed').textContent = s.bed;
+          document.getElementById('spec-occ').textContent = s.occ;
+          document.getElementById('spec-bath').textContent = s.bath;
+          document.getElementById('suite-badge').textContent = s.badge;
+          document.getElementById('gallery-main-img').src = s.img;
+          document.getElementById('gallery-caption').textContent = s.caption;
+          updateCalculations();
+        });
+      });
+
+      // Gallery thumbnail swap
+      document.querySelectorAll('.gallery-thumb').forEach((thumb) => {
+        thumb.addEventListener('click', () => {
+          const newSrc = thumb.getAttribute('data-img');
+          const newCaption = thumb.getAttribute('data-caption');
+          if (newSrc) document.getElementById('gallery-main-img').src = newSrc;
+          if (newCaption) document.getElementById('gallery-caption').textContent = newCaption;
+        });
+      });
+
+      // Booking confirmation
+      document.getElementById('confirm-booking-btn')?.addEventListener('click', () => {
+        const box = document.getElementById('booking-confirmation');
+        const summary = document.getElementById('confirmation-summary');
+        const total = document.getElementById('calc-total').textContent;
+        summary.textContent = suites[currentSuite].name + ' del ' + checkInDay + ' al ' + checkOutDay + ' Dic 2026 · Total ' + total + ' (cancelación flexible).';
+        box.classList.remove('hidden');
+      });
+
+      updateCalculations();
+    })();
+  </script>
+
+
+</body></html>

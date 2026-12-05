@@ -1,0 +1,666 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubicación y Complejo Cultural | Hotel Royal Pedregal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'travertine-limestone': '#F6F3EC',
+        'warm-sand': '#EDE8DD',
+        'volcanic-basalt': '#161615',
+        'basalt-surface': '#1E1D1B',
+        'basalt-border': '#2E2D2A',
+        'primary-ink': '#181715',
+        'secondary-ink': '#57534A',
+        'pedregal-terracotta': '#B55434',
+        'pedregal-terracotta-hover': '#9D4224',
+        'on-terracotta': '#FFFFFF',
+        'botanical-moss': '#24382E',
+        'on-moss': '#F6F3EC',
+        'hairline': '#DCD6C8',
+        'dark-muted': '#B8B2A6',
+        'surface-white': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '2px',
+        'sm': '2px',
+        'md': '2px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['60px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '300' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '300' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.96px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg': ['38px', { lineHeight: '44px', letterSpacing: '-0.76px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'title-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.88px', fontWeight: '500' }],
+        'mono-xs': ['10px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-travertine-limestone text-primary-ink font-body antialiased selection:bg-pedregal-terracotta selection:text-on-terracotta">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. SOLID LUXURY HEADER (Shell Parity) -->
+    <header id="site-header" class="sticky top-0 inset-x-0 z-50 border-b border-hairline bg-travertine-limestone text-primary-ink">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Left: Minimalist serif monogram & wordmark -->
+        <a href="../royal-pedregal-home/HotelRoyalPedregal.html" class="flex items-center gap-gutter-md group shrink-0">
+          <div class="w-9 h-9 border border-primary-ink flex items-center justify-center rounded-sm shrink-0">
+            <span class="font-display text-title-lg leading-none">RP</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-display text-title-lg tracking-wide leading-none whitespace-nowrap">ROYAL PEDREGAL</span>
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink mt-1 whitespace-nowrap">CIUDAD DE MÉXICO · SUR</span>
+          </div>
+        </a>
+
+        <!-- Center: Clean navigation links -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg xl:gap-gutter-xl">
+          <a href="../habitacion-detalle/HabitacionDetalle.html" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Habitaciones</a>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Gastronomía</a>
+          <a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="label-md" class="font-label text-label-md hover:text-pedregal-terracotta-hover transition-colors duration-state-change whitespace-nowrap">Congresos y Bodas</a>
+          <a href="#complejo-cultural" data-design-text-token="label-md" class="font-label text-label-md border-b border-primary-ink pb-0.5 whitespace-nowrap">Complejo Cultural</a>
+          <a href="#mapa-interactivo" data-design-text-token="label-md" class="font-label text-label-md border-b border-primary-ink pb-0.5 whitespace-nowrap">Ubicación</a>
+        </nav>
+
+        <!-- Right: Language switch & Terracotta CTA -->
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <button type="button" class="font-mono text-mono-xs uppercase text-secondary-ink hover:text-primary-ink transition-colors duration-state-change whitespace-nowrap">
+            <span data-design-text-token="mono-xs">ES / EN</span>
+          </button>
+          <!-- COMPONENT: button-primary -->
+          <a href="../habitacion-detalle/HabitacionDetalle.html#panel-reserva" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-pedregal-terracotta hover:bg-pedregal-terracotta-hover text-on-terracotta font-label text-label-md px-gutter-lg py-gutter-md rounded-sm transition-colors duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-md">Reservar Ahora</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. EDITORIAL LOCATION HERO STRIP -->
+      <section class="bg-warm-sand border-b border-hairline py-section-sm">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-secondary-ink">
+              19.3032° N, 99.2001° W — PERIFÉRICO SUR 4363, JARDINES EN LA MONTAÑA
+            </span>
+            <a href="../royal-pedregal-home/HotelRoyalPedregal.html" data-design-text-token="label-md" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary-ink hover:text-pedregal-terracotta-hover transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+              <span>Volver al Inicio</span>
+            </a>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary-ink max-w-4xl text-balance">
+            Enlace estratégico al sur de la ciudad y destino cultural integrado.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-secondary-ink max-w-2xl text-pretty">
+            Conectividad inmediata con Perisur, UNAM, Bosque de Tlalpan y la zona hospitalaria, junto con acceso directo a nuestro teatro, sala inmersiva y vida nocturna.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. INTERACTIVE ARCHITECTURAL MAP & NEARBY ATTRACTIONS -->
+      <section id="mapa-interactivo" class="bg-travertine-limestone py-section-md">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column (7 cols): Interactive Architectural Map -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="border border-hairline bg-warm-sand rounded-sm overflow-hidden flex flex-col">
+              <!-- Map Header Bar -->
+              <div class="px-gutter-lg py-gutter-md border-b border-hairline bg-travertine-limestone flex flex-wrap items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-body-md text-pedregal-terracotta-hover" aria-hidden="true">explore</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-primary-ink">PLANO ARQUITECTÓNICO · ZONA SUR CDMX</span>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">SELECCIONE UN PUNTO DE INTERÉS</span>
+              </div>
+
+              <!-- Interactive SVG Architectural Cartography -->
+              <div class="relative bg-warm-sand aspect-[16/11] w-full">
+                <svg viewBox="0 0 800 550" class="w-full h-full" role="img" aria-label="Mapa interactivo de Hotel Royal Pedregal y puntos de interés en el sur de la Ciudad de México">
+                  <!-- Subtle architectural grid -->
+                  <defs>
+                    <pattern id="pedregal-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DCD6C8" stroke-width="0.8"></path>
+                    </pattern>
+                  </defs>
+                  <rect width="800" height="550" fill="#EDE8DD"></rect>
+                  <rect width="800" height="550" fill="url(#pedregal-grid)"></rect>
+
+                  <!-- Botanical & Ecological Zones (Bosque de Tlalpan & Reserva Ecológica) -->
+                  <polygon points="480,330 760,310 780,520 510,510" fill="#24382E" opacity="0.14"></polygon>
+                  <text x="640" y="425" text-anchor="middle" fill="#24382E" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.2">BOSQUE DE TLALPAN</text>
+
+                  <polygon points="300,30 560,25 580,170 320,185" fill="#24382E" opacity="0.10"></polygon>
+                  <text x="440" y="95" text-anchor="middle" fill="#24382E" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.2">RESERVA DEL PEDREGAL</text>
+
+                  <!-- Major Arteries -->
+                  <!-- Anillo Periférico Sur -->
+                  <path d="M 40 310 Q 260 280 420 265 T 770 215" fill="none" stroke="#57534A" stroke-width="5"></path>
+                  <path d="M 40 310 Q 260 280 420 265 T 770 215" fill="none" stroke="#F6F3EC" stroke-width="1.5" stroke-dasharray="8 6"></path>
+                  <text x="155" y="275" fill="#57534A" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">ANILLO PERIFÉRICO SUR</text>
+
+                  <!-- Av. Insurgentes Sur -->
+                  <path d="M 480 20 L 535 530" fill="none" stroke="#57534A" stroke-width="3.5"></path>
+                  <text x="518" y="150" fill="#57534A" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1" transform="rotate(84 518 150)">INSURGENTES SUR</text>
+
+                  <!-- Carretera Picacho-Ajusco -->
+                  <path d="M 270 285 L 155 520" fill="none" stroke="#DCD6C8" stroke-width="3"></path>
+                  <text x="165" y="455" fill="#57534A" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">PICACHO-AJUSCO</text>
+
+                  <!-- Dynamic Route Line from Hotel (380, 268) to Selected Landmark -->
+                  <line id="map-route-line" x1="380" y1="268" x2="505" y2="250" stroke="#B55434" stroke-width="2.5" stroke-dasharray="5 4"></line>
+
+                  <!-- Landmark Pins -->
+                  <!-- 1. Perisur (505, 250) -->
+                  <g class="map-pin cursor-pointer" data-poi="perisur" transform="translate(505, 250)">
+                    <circle r="14" fill="#F6F3EC" stroke="#181715" stroke-width="1.5"></circle>
+                    <text y="4" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">01</text>
+                    <rect x="-42" y="18" width="84" height="20" rx="2" fill="#F6F3EC" stroke="#DCD6C8"></rect>
+                    <text y="32" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="10">PERISUR</text>
+                  </g>
+
+                  <!-- 2. UNAM / CCU (465, 115) -->
+                  <g class="map-pin cursor-pointer" data-poi="unam" transform="translate(465, 115)">
+                    <circle r="14" fill="#F6F3EC" stroke="#181715" stroke-width="1.5"></circle>
+                    <text y="4" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">02</text>
+                    <rect x="-56" y="-38" width="112" height="20" rx="2" fill="#F6F3EC" stroke="#DCD6C8"></rect>
+                    <text y="-24" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="10">UNAM · CCU</text>
+                  </g>
+
+                  <!-- 3. Bosque de Tlalpan (615, 360) -->
+                  <g class="map-pin cursor-pointer" data-poi="bosque" transform="translate(615, 360)">
+                    <circle r="14" fill="#F6F3EC" stroke="#181715" stroke-width="1.5"></circle>
+                    <text y="4" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">03</text>
+                    <rect x="-66" y="18" width="132" height="20" rx="2" fill="#F6F3EC" stroke="#DCD6C8"></rect>
+                    <text y="32" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="10">BOSQUE TLALPAN</text>
+                  </g>
+
+                  <!-- 4. Zona de Hospitales (695, 225) -->
+                  <g class="map-pin cursor-pointer" data-poi="hospitales" transform="translate(695, 225)">
+                    <circle r="14" fill="#F6F3EC" stroke="#181715" stroke-width="1.5"></circle>
+                    <text y="4" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">04</text>
+                    <rect x="-62" y="-38" width="124" height="20" rx="2" fill="#F6F3EC" stroke="#DCD6C8"></rect>
+                    <text y="-24" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="10">HOSPITALES SUR</text>
+                  </g>
+
+                  <!-- 5. Six Flags México (195, 420) -->
+                  <g class="map-pin cursor-pointer" data-poi="sixflags" transform="translate(195, 420)">
+                    <circle r="14" fill="#F6F3EC" stroke="#181715" stroke-width="1.5"></circle>
+                    <text y="4" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">05</text>
+                    <rect x="-54" y="18" width="108" height="20" rx="2" fill="#F6F3EC" stroke="#DCD6C8"></rect>
+                    <text y="32" text-anchor="middle" fill="#181715" font-family="JetBrains Mono, monospace" font-size="10">SIX FLAGS MX</text>
+                  </g>
+
+                  <!-- HOTEL ROYAL PEDREGAL ANCHOR PIN (380, 268) -->
+                  <g transform="translate(380, 268)">
+                    <rect x="-16" y="-16" width="32" height="32" rx="2" fill="#B55434" stroke="#181715" stroke-width="1.5"></rect>
+                    <text y="5" text-anchor="middle" fill="#FFFFFF" font-family="Cormorant Garamond, serif" font-size="15" font-weight="600">RP</text>
+                    <rect x="-82" y="-44" width="164" height="22" rx="2" fill="#161615"></rect>
+                    <text y="-29" text-anchor="middle" fill="#F6F3EC" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="0.8">HOTEL ROYAL PEDREGAL</text>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Selected Landmark Route Detail Bar -->
+              <div class="px-gutter-lg py-gutter-md border-t border-hairline bg-travertine-limestone flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span id="route-category" data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-pedregal-terracotta-hover">COMPRAS &amp; NEGOCIOS · RUTA DIRECTA</span>
+                  <h2 id="route-title" data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink">Centro Comercial Perisur</h2>
+                  <p id="route-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">
+                    Acceso directo sobre Anillo Periférico Sur hacia El Palacio de Hierro, boutiques y corporativos.
+                  </p>
+                </div>
+                <div class="flex items-center gap-gutter-md shrink-0 border border-hairline bg-warm-sand px-gutter-md py-gutter-sm rounded-sm">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">TIEMPO ESTIMADO</span>
+                    <span id="route-time" data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink tabular-nums">3 min · 1.2 km</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Nearby Attractions Directory & Address -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">DISTANCIAS Y CONECTIVIDAD</span>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-ink">
+                Puntos clave del Pedregal
+              </h2>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div role="tablist" aria-label="Filtrar puntos de interés" class="flex flex-wrap items-center gap-gutter-xs">
+              <button type="button" data-cat="all" class="poi-filter px-gutter-md py-gutter-xs border border-primary-ink bg-primary-ink text-travertine-limestone font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+                TODOS
+              </button>
+              <button type="button" data-cat="negocios" class="poi-filter px-gutter-md py-gutter-xs border border-hairline bg-transparent text-primary-ink hover:border-primary-ink font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+                NEGOCIOS
+              </button>
+              <button type="button" data-cat="cultura" class="poi-filter px-gutter-md py-gutter-xs border border-hairline bg-transparent text-primary-ink hover:border-primary-ink font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+                CULTURA
+              </button>
+              <button type="button" data-cat="salud" class="poi-filter px-gutter-md py-gutter-xs border border-hairline bg-transparent text-primary-ink hover:border-primary-ink font-mono text-mono-xs uppercase rounded-sm transition-colors duration-state-change">
+                ZONA MÉDICA
+              </button>
+            </div>
+
+            <!-- Directory List -->
+            <div class="divide-y divide-hairline border-t border-b border-hairline">
+              <button type="button" data-poi="perisur" data-cat="negocios" class="poi-item w-full py-gutter-md px-gutter-sm flex items-center justify-between gap-gutter-md text-left bg-warm-sand transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-pedregal-terracotta-hover">01</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">Perisur &amp; Palacio de Hierro</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Compras, gastronomía y torres corporativas</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink tabular-nums shrink-0">3 MIN</span>
+              </button>
+
+              <button type="button" data-poi="unam" data-cat="cultura" class="poi-item w-full py-gutter-md px-gutter-sm flex items-center justify-between gap-gutter-md text-left hover:bg-warm-sand transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-secondary-ink">02</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">UNAM &amp; Centro Cultural Universitario</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">MUAC, Sala Nezahualcóyotl y Estadio Olímpico</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink tabular-nums shrink-0">6 MIN</span>
+              </button>
+
+              <button type="button" data-poi="bosque" data-cat="cultura" class="poi-item w-full py-gutter-md px-gutter-sm flex items-center justify-between gap-gutter-md text-left hover:bg-warm-sand transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-secondary-ink">03</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">Bosque de Tlalpan</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Reserva ecológica y circuitos de carrera matutinos</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink tabular-nums shrink-0">5 MIN</span>
+              </button>
+
+              <button type="button" data-poi="hospitales" data-cat="salud" class="poi-item w-full py-gutter-md px-gutter-sm flex items-center justify-between gap-gutter-md text-left hover:bg-warm-sand transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-secondary-ink">04</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">Zona de Hospitales Tlalpan</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Médica Sur, Ángeles Pedregal e Institutos Nacionales</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink tabular-nums shrink-0">8 MIN</span>
+              </button>
+
+              <button type="button" data-poi="sixflags" data-cat="cultura" class="poi-item w-full py-gutter-md px-gutter-sm flex items-center justify-between gap-gutter-md text-left hover:bg-warm-sand transition-colors duration-state-change">
+                <div class="flex items-center gap-gutter-md">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-secondary-ink">05</span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-primary-ink">Six Flags México &amp; Picacho</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink">Entretenimiento familiar sobre Carretera Picacho-Ajusco</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-primary-ink tabular-nums shrink-0">9 MIN</span>
+              </button>
+            </div>
+
+            <!-- Address & Valet Box -->
+            <div class="border border-hairline bg-warm-sand p-gutter-lg rounded-sm flex flex-col gap-gutter-sm">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">DIRECCIÓN OFICIAL Y ACCESO</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary-ink">
+                Anillo Periférico Sur 4363, Jardines en la Montaña, Tlalpan, 14210 Ciudad de México, CDMX.
+              </p>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-botanical-moss">
+                ESTACIONAMIENTO TECHADO Y VALET PARKING 24 HRS SIN COSTO PARA HUÉSPEDES
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. DARK EDITORIAL SECTION — COMPLEJO CULTURAL & ENTRETENIMIENTO -->
+      <section id="complejo-cultural" class="bg-volcanic-basalt text-travertine-limestone py-section-md lg:py-section-lg border-t border-basalt-border">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg border-b border-basalt-border pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">ECOSISTEMA DE ENTRETENIMIENTO INTEGRADO</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-travertine-limestone text-balance">
+                Teatro, arte inmersivo y vida nocturna bajo un mismo techo.
+              </h2>
+            </div>
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">
+              ACCESO DIRECTO PARA HUÉSPEDES Y VISITANTES
+            </span>
+          </div>
+
+          <!-- 3-Column Cultural Guide Cards -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Venue 1: Teatro Royal Pedregal -->
+            <article class="border border-basalt-border bg-basalt-surface rounded-sm flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden border-b border-basalt-border">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdzPfUbkqtk5Mn4KTGCcW76pcazF_3DRKowYiN3GWQ2hHyIDNdPlYOIHUkDPl5xYYTWJDe9EJwCArf9WbQjwT34jWrmr1IOZDvxOB3mEzfc69DwtvC7X9S-n7pAx5coMxcQ-_iz5dSyLBDrK-O-_LfdCtilJx_blASjWo87wApbaWoLdt81ExgDxT4_Pd5EZGn23zDLlaoLTqb_aoC37VCs0p-frENTLmCyFpX6piZaVPwFVlBjHDHKtUrgraM" alt="Auditorio del Teatro Royal Pedregal con 380 butacas y paneles acústicos de madera" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-dark-muted">380 BUTACAS · ACÚSTICA DE CONCIERTO</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-travertine-limestone">Teatro Royal Pedregal</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+                    Foro escénico con visibilidad isóptica total para temporadas teatrales, conciertos acústicos y conferencias magistrales.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="label-md" class="inline-flex items-center justify-center border border-basalt-border hover:border-travertine-limestone text-travertine-limestone font-label text-label-md px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change">
+                  Consultar Cartelera →
+                </a>
+              </div>
+            </article>
+
+            <!-- Venue 2: Sala Inmersiva Fusión Pedregal -->
+            <article class="border border-basalt-border bg-basalt-surface rounded-sm flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden border-b border-basalt-border">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA1r8ZZV9S7UN5vVZrN8vB2XbYF_mZWDLX3Oulmr0l5pXrVHtA3ZW9nIwlrhagkT_V9Tuj8fi49oxTS6b0_UZnCUI69sputqIK79W7BkuiL-tbVZMECNnBFMFtdL7DyigbpixabUC_SLFf3P47rWe5-mesEN5umLaqRCTfNG52ETp8FFScA1hfqflJoY2xeCNTMXXgLi4okZPdvkuwFYfCr60hDOw_JLu9YjS1LJx6cOdQmPZ7MMBwOTkShQffkB0oLFoo" alt="Sala Inmersiva Fusión Pedregal con proyecciones digitales monumentales sobre muros oscuros" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-dark-muted">ARTE DIGITAL 360° · PROYECCIÓN MONUMENTAL</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-travertine-limestone">Sala Inmersiva Fusión Pedregal</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+                    Espacio multisensorial dedicado a exhibiciones de arte digital contemporáneo, lanzamientos de marca y recepciones privadas.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="label-md" class="inline-flex items-center justify-center border border-basalt-border hover:border-travertine-limestone text-travertine-limestone font-label text-label-md px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change">
+                  Ver Exhibiciones →
+                </a>
+              </div>
+            </article>
+
+            <!-- Venue 3: Bar Calle de las Sirenas -->
+            <article class="border border-basalt-border bg-basalt-surface rounded-sm flex flex-col justify-between overflow-hidden">
+              <div>
+                <div class="aspect-[4/3] w-full overflow-hidden border-b border-basalt-border">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBH78bpSU7VzozLTtXNDryVK3TWQPrl5vO5H-nDy0PDEgrLT4ItmFSe8xLQO4WNuNPhyr-llHuoCXLbatYWjudZZLbMTvxOH05iqfSlhiTOR0R-WJWlnQ94phcV5i8CGVve7g4DTJdY7PgSOBZKWrSKcOnIv8Jqik9c_GcCOFlWHTllcpZE0lL_q856fLOKY2yTsuevHAPH-pUqxZEqyIp0Nunl5-3hcAsMoLrjv3-mziJHzJM3IikHj7SxXSsq5NI" alt="Bar Calle de las Sirenas con barra de piedra volcánica e iluminación cálida nocturna" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase text-dark-muted">MIXOLOGÍA &amp; MÚSICA EN VIVO · JUE A SÁB</span>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-travertine-limestone">Bar Calle de las Sirenas</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+                    El punto de encuentro nocturno del sur de la ciudad con coctelería clásica, música en vivo y servicio privado para huéspedes.
+                  </p>
+                </div>
+              </div>
+              <div class="px-gutter-lg pb-gutter-lg">
+                <a href="../habitacion-detalle/HabitacionDetalle.html#panel-reserva" data-design-text-token="label-md" class="inline-flex items-center justify-center border border-basalt-border hover:border-travertine-limestone text-travertine-limestone font-label text-label-md px-gutter-md py-gutter-sm rounded-sm transition-colors duration-state-change">
+                  Reservar Mesa →
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ARRIVAL & CONCIERGE LOGISTICS STRIP -->
+      <section class="bg-warm-sand border-t border-hairline">
+        <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin">
+          <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-hairline border-x border-hairline">
+            <div class="p-gutter-xl flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">TRASLADOS EJECUTIVOS</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink">Aeropuerto AICM y Toluca</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink text-pretty">
+                Coordinación privada con chofer bilingüe desde las terminales aéreas directo a recepción.
+              </p>
+            </div>
+
+            <div class="p-gutter-xl flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">ESTACIONAMIENTO TECHADO</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink">Valet Parking 24 Horas</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink text-pretty">
+                Resguardo sin costo para reservaciones directas y acceso preferencial para eventos en Salón Obsidiana.
+              </p>
+            </div>
+
+            <div class="p-gutter-xl flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-secondary-ink">CONCIERGE CULTURAL</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-primary-ink">Boletos y Experiencias</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-ink text-pretty">
+                Gestión de localidades preferentes para Teatro Royal Pedregal, MUAC y reservas en Tezka.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. MINIMALIST ARCHITECTURAL FOOTER (Shell Parity) -->
+    <footer class="bg-volcanic-basalt text-travertine-limestone pt-section-md pb-gutter-xl border-t border-basalt-border">
+      <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-section-sm border-b border-basalt-border">
+          <!-- Col 1: Brand & Address -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="body-lg" class="font-display text-body-lg tracking-wide text-travertine-limestone whitespace-nowrap">
+              HOTEL ROYAL PEDREGAL
+            </span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+              Anillo Periférico Sur 4363, Jardines en la Montaña, Tlalpan, 14210 Ciudad de México, CDMX
+            </p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-limestone tabular-nums">
+              Tel. 55 5449 4000
+            </p>
+          </div>
+
+          <!-- Col 2: Estancia -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Estancia</span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="../habitacion-detalle/HabitacionDetalle.html" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Habitaciones</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#reservar" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Ofertas Directas</a></li>
+              <li><a href="#mapa-interactivo" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Spa &amp; Albercas</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#reservar" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Facturación</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Experiencias -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Experiencias</span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Restaurante Tezka</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#gastronomia" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Brunch Primavera</a></li>
+              <li><a href="#complejo-cultural" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Teatro Royal</a></li>
+              <li><a href="../royal-pedregal-home/HotelRoyalPedregal.html#congresos" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-limestone hover:text-dark-muted transition-colors duration-state-change">Bodas</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Newsletter Exclusivo -->
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">Newsletter Exclusivo</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-muted text-pretty">
+              Reciba tarifas preferenciales directas y temporadas gastronómicas de Tezka.
+            </p>
+            <form id="newsletter-form" class="flex border border-basalt-border rounded-sm overflow-hidden">
+              <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+              <input id="newsletter-email" type="email" required placeholder="correo@dominio.com" class="flex-1 min-w-0 bg-basalt-surface border-0 px-gutter-md py-gutter-sm font-body text-body-sm text-travertine-limestone placeholder:text-dark-muted focus:ring-0">
+              <button type="submit" class="bg-pedregal-terracotta hover:bg-pedregal-terracotta-hover text-on-terracotta font-label text-label-md px-gutter-md py-gutter-sm transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Suscribirse</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">
+            © 2026 HOTEL ROYAL PEDREGAL · CIUDAD DE MÉXICO
+          </span>
+          <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase text-dark-muted">
+            AVISO DE PRIVACIDAD · TÉRMINOS DE RESERVACIÓN DIRECTA
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const pois = {
+        perisur: {
+          x: 505, y: 250,
+          category: 'COMPRAS & NEGOCIOS · RUTA DIRECTA',
+          title: 'Centro Comercial Perisur',
+          desc: 'Acceso directo sobre Anillo Periférico Sur hacia El Palacio de Hierro, boutiques y corporativos.',
+          time: '3 min · 1.2 km'
+        },
+        unam: {
+          x: 465, y: 115,
+          category: 'CULTURA & ACADEMIA · RUTA DIRECTA',
+          title: 'UNAM & Centro Cultural Universitario',
+          desc: 'Conexión inmediata por Insurgentes Sur al Museo Universitario Arte Contemporáneo (MUAC) y Sala Nezahualcóyotl.',
+          time: '6 min · 3.4 km'
+        },
+        bosque: {
+          x: 615, y: 360,
+          category: 'NATURALEZA & DEPORTE · RUTA DIRECTA',
+          title: 'Bosque de Tlalpan',
+          desc: 'Área natural protegida con pistas de arcilla y senderos boscosos ideales para entrenamiento matutino.',
+          time: '5 min · 2.1 km'
+        },
+        hospitales: {
+          x: 695, y: 225,
+          category: 'ZONA MÉDICA · RUTA DIRECTA',
+          title: 'Zona de Hospitales Tlalpan',
+          desc: 'Traslado rápido hacia Médica Sur, Hospital Ángeles Pedregal e Institutos Nacionales de Salud.',
+          time: '8 min · 4.3 km'
+        },
+        sixflags: {
+          x: 195, y: 420,
+          category: 'ENTRETENIMIENTO FAMILIAR · RUTA DIRECTA',
+          title: 'Six Flags México & Picacho-Ajusco',
+          desc: 'Acceso directo subiendo por Carretera Picacho-Ajusco desde Anillo Periférico Sur.',
+          time: '9 min · 4.8 km'
+        }
+      };
+
+      const routeLine = document.getElementById('map-route-line');
+      const routeCat = document.getElementById('route-category');
+      const routeTitle = document.getElementById('route-title');
+      const routeDesc = document.getElementById('route-desc');
+      const routeTime = document.getElementById('route-time');
+
+      function selectPoi(key) {
+        const data = pois[key];
+        if (!data) return;
+
+        if (routeLine) {
+          routeLine.setAttribute('x2', String(data.x));
+          routeLine.setAttribute('y2', String(data.y));
+        }
+        routeCat.textContent = data.category;
+        routeTitle.textContent = data.title;
+        routeDesc.textContent = data.desc;
+        routeTime.textContent = data.time;
+
+        document.querySelectorAll('.poi-item').forEach((item) => {
+          if (item.getAttribute('data-poi') === key) {
+            item.classList.add('bg-warm-sand');
+          } else {
+            item.classList.remove('bg-warm-sand');
+          }
+        });
+      }
+
+      document.querySelectorAll('.map-pin, .poi-item').forEach((el) => {
+        el.addEventListener('click', () => {
+          const key = el.getAttribute('data-poi');
+          if (key) selectPoi(key);
+        });
+      });
+
+      document.querySelectorAll('.poi-filter').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-cat');
+          document.querySelectorAll('.poi-filter').forEach((b) => {
+            b.classList.remove('bg-primary-ink', 'text-travertine-limestone', 'border-primary-ink');
+            b.classList.add('bg-transparent', 'text-primary-ink', 'border-hairline');
+          });
+          btn.classList.add('bg-primary-ink', 'text-travertine-limestone', 'border-primary-ink');
+          btn.classList.remove('bg-transparent', 'border-hairline');
+
+          document.querySelectorAll('.poi-item').forEach((item) => {
+            if (cat === 'all' || item.getAttribute('data-cat') === cat) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
